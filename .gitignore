@@ -1,0 +1,9 @@
+# Build output
+bin/
+obj/
+
+# Release artifacts (published to GitHub releases)
+dist/
+
+# Scratch release notes (pattern kept untracked)
+.release-notes-*.md

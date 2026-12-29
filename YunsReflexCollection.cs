@@ -1,29 +1,33 @@
 using SPTarkov.DI.Annotations;
 using SPTarkov.Server.Core.DI;
 using SPTarkov.Server.Core.Models.Spt.Mod;
-using SPTarkov.Server.Core.Models.Utils;
+using SPTarkov.Common.Models.Logging;
 
 namespace ReturnYRC;
 
-public record ModMetadata : AbstractModMetadata
+// SPT 4.1 replaced the AbstractModMetadata base class with a plain IModMetadata
+// interface, and dropped IsBundleMod (bundle mods are picked up from bundles.json).
+public record ModMetadata : IModMetadata
 {
-    public override string ModGuid { get; init; } = "com.glassfullofslop.yunsreflexcollection";
-    public override string Name { get; init; } = "YunsReflexCollection";
-    public override string Author { get; init; } = "GlassFullOfSlop";
-    public override List<string>? Contributors { get; init; }
-    public override SemanticVersioning.Version Version { get; init; } = new("1.0.2");
-    public override SemanticVersioning.Range SptVersion { get; init; } = new("~4.0.0");
-    public override List<string>? Incompatibilities { get; init; }
-    public override Dictionary<string, SemanticVersioning.Range>? ModDependencies { get; init; }
-    public override string? Url { get; init; }
-    public override bool? IsBundleMod { get; init; } = true;
-    public override string License { get; init; } = "MIT";
+    public string ModGuid { get; init; } = "com.glassfullofslop.yunsreflexcollection";
+    public string Name { get; init; } = "YunsReflexCollection";
+    public string Author { get; init; } = "GlassFullOfSlop";
+    public List<string>? Contributors { get; init; }
+    public SemanticVersioning.Version Version { get; init; } = new("1.0.3");
+    public SemanticVersioning.Range SptVersion { get; init; } = new("~4.1.0");
+    public bool HasPrepatcher { get; init; } = false;
+    public List<string>? Incompatibilities { get; init; }
+    public Dictionary<string, SemanticVersioning.Range>? ModDependencies { get; init; }
+    public string? Url { get; init; }
+    public string License { get; init; } = "MIT";
 }
 
-[Injectable(TypePriority = OnLoadOrder.PostSptModLoader)]
+// OnLoadOrder.PostSptModLoader became PostLoad, and IOnLoad.OnLoad() became
+// OnLoadAsync(CancellationToken).
+[Injectable(TypePriority = OnLoadOrder.PostLoad)]
 public class ReturnYRC(ISptLogger<ReturnYRC> logger) : IOnLoad
 {
-    public Task OnLoad()
+    public Task OnLoadAsync(CancellationToken cancellationToken)
     {
         logger.Success("Yun's Reflex Collection Loaded!");
         return Task.CompletedTask;

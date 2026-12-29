@@ -5,7 +5,9 @@
 - [x] Port to SPT 4.1 API (`IModMetadata`, `PostLoad`, `OnLoadAsync`, `bundles.json` pickup)
 - [x] Version aligned in `YunsReflexCollection.cs` and `.csproj` (1.0.3)
 - [x] Build verified (`dotnet build -c Release`, version string present in DLL)
-- [x] Release zip packaged with correct SPT 4.x layout (`user/mods/YunsReflexCollection/`)
+- [x] Release zip packaged with correct SPT 4.x layout (`user/mods/YunsReflexCollection/`),
+      named `YunsReflexCollection-Continued-1.0.3.zip`
+- [x] "(Continued)" branding in mod name, log line, README, zip name, release title/notes
 - [x] GitHub repo `NurdW/yuns-reflex-continued` created, tagged `1.0.3`, release published
       (old repo kept as git remote `upstream` = GlassFullOfSlop/YunsReflexCollection; tags use bare `1.0.3` like the old `1.0.0`/`1.0.2`)
 - [ ] User: upload zip to VirusTotal, copy scan link
@@ -24,5 +26,7 @@
 - The Forge mod page is the existing one: <https://sp-mod.com/mod/2742/yuns-reflex-collection>
   (last published version there is 1.0.2 for SPT 4.0.13). This release adds 1.0.3.
 - Forge has no file upload — the version form links to the GitHub release asset URL:
-  https://github.com/NurdW/yuns-reflex-continued/releases/download/1.0.3/YunsReflexCollection-1.0.3.zip
+  https://github.com/NurdW/yuns-reflex-continued/releases/download/1.0.3/YunsReflexCollection-Continued-1.0.3.zip
 - `gh` commands in this folder default to the new repo (`gh repo set-default` was run).
+- GUID, assembly/DLL name and install folder stay `YunsReflexCollection` on purpose —
+  upgraders from 1.0.2 overwrite cleanly instead of getting two copies (duplicate GUID).

@@ -2,9 +2,11 @@
 
 ![](https://forge-static.sp-tarkov.com/mods/JDBSVJOrqh9BkLR5icRw01J0VoiXHnrIIjIXAeKJ.jpg)
 
-Custom meshes and reticles for reflex / holographic sights in Escape from Tarkov (SPT).
-This mod replaces the vanilla sight models with the community-made versions originally
-created by **Yunthegane**, who allowed them to be released in an updated mod.
+**This is the continued edition** of Yun's Reflex Collection, maintained by
+**GlassFullOfSlop**. It replaces the vanilla sight models with the community-made
+versions originally created by **Yunthegane**, who allowed them to be released in an
+updated mod. If you're looking for the original (no longer maintained), see
+[The better reflex sight collection](https://sp-mod.com/mod/2289/the-better-reflex-sight-collection).
 
 ## Supported sights
 

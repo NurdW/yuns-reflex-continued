@@ -1,4 +1,4 @@
-# Yun's Reflex Collection (Continued)
+# Yun's Reflex (Continued)
 
 ![](https://forge-static.sp-tarkov.com/mods/JDBSVJOrqh9BkLR5icRw01J0VoiXHnrIIjIXAeKJ.jpg)
 
@@ -26,7 +26,7 @@ Marks showcase: <https://imgur.com/a/XSH6dh2>
 
 ## Installation
 
-1. Download `YunsReflexCollection-<version>.zip` from the [releases page](../../releases).
+1. Download `YunsReflex-Continued-<version>.zip` from the [releases page](../../releases).
 2. Extract the zip **into your SPT folder** (the one containing `user/`).
    It contains `user/mods/YunsReflexCollection/` — merge when asked.
 3. Start the server. The log should show `Yun's Reflex Collection Loaded!`.

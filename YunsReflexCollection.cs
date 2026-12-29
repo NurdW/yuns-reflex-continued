@@ -13,7 +13,7 @@ namespace ReturnYRC;
 public record ModMetadata : IModMetadata
 {
     public string ModGuid { get; init; } = "com.glassfullofslop.yunsreflexcollection";
-    public string Name { get; init; } = "Yun's Reflex Collection (Continued)";
+    public string Name { get; init; } = "Yun's Reflex (Continued)";
     public string Author { get; init; } = "GlassFullOfSlop";
     public List<string>? Contributors { get; init; }
     public SemanticVersioning.Version Version { get; init; } = new("1.0.3");
@@ -32,7 +32,7 @@ public class ReturnYRC(ISptLogger<ReturnYRC> logger) : IOnLoad
 {
     public Task OnLoadAsync(CancellationToken cancellationToken)
     {
-        logger.Success("Yun's Reflex Collection (Continued) Loaded!");
+        logger.Success("Yun's Reflex (Continued) Loaded!");
         return Task.CompletedTask;
     }
 }

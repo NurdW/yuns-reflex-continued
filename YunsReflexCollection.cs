@@ -7,12 +7,12 @@ namespace ReturnYRC;
 
 // SPT 4.1 replaced the AbstractModMetadata base class with a plain IModMetadata
 // interface, and dropped IsBundleMod (bundle mods are picked up from bundles.json).
-// GUID, assembly and mod folder names intentionally stay "YunsReflexCollection":
-// upgraders from 1.0.2 overwrite the same install instead of ending up with two
-// copies of the mod (duplicate GUID / double-loaded bundles).
+// The GUID is new on purpose: the old com.glassfullofslop.yunsreflexcollection is
+// taken by the 4.0-series release, and this targets a different SPT entirely.
+// Assembly and mod folder names stay "YunsReflexCollection" (just internal names).
 public record ModMetadata : IModMetadata
 {
-    public string ModGuid { get; init; } = "com.glassfullofslop.yunsreflexcollection";
+    public string ModGuid { get; init; } = "com.glassfullofslop.yunsreflexcontinued";
     public string Name { get; init; } = "Yun's Reflex (Continued)";
     public string Author { get; init; } = "GlassFullOfSlop";
     public List<string>? Contributors { get; init; }

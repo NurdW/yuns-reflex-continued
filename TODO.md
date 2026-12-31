@@ -28,6 +28,6 @@
 - Forge has no file upload — the version form links to the GitHub release asset URL:
   https://github.com/NurdW/yuns-reflex-continued/releases/download/1.0.3/YunsReflex-Continued-1.0.3.zip
 - `gh` commands in this folder default to the new repo (`gh repo set-default` was run).
-- GUID is new (`com.glassfullofslop.yunsreflexcontinued`) — the old
+- GUID is new (`com.slopbot.yunsreflexcontinued`) — the old
   `com.glassfullofslop.yunsreflexcollection` is taken by the 4.0-series release.
   Assembly/DLL name and install folder stay `YunsReflexCollection` (internal names only).

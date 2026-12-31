@@ -12,7 +12,7 @@ namespace ReturnYRC;
 // Assembly and mod folder names stay "YunsReflexCollection" (just internal names).
 public record ModMetadata : IModMetadata
 {
-    public string ModGuid { get; init; } = "com.glassfullofslop.yunsreflexcontinued";
+    public string ModGuid { get; init; } = "com.slopbot.yunsreflexcontinued";
     public string Name { get; init; } = "Yun's Reflex (Continued)";
     public string Author { get; init; } = "GlassFullOfSlop";
     public List<string>? Contributors { get; init; }

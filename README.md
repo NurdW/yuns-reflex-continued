@@ -27,8 +27,8 @@ Marks showcase: <https://imgur.com/a/XSH6dh2>
 ## Installation
 
 1. Download `YunsReflex-Continued-<version>.zip` from the [releases page](../../releases).
-2. Extract the zip **into your SPT folder** (the one containing `user/`).
-   It contains `user/mods/YunsReflexCollection/` — merge when asked.
+2. Extract the zip **into your SPT folder** (the one containing `SPT_Runtime/`).
+   It contains `SPT_Runtime/user/mods/YunsReflexCollection/` — merge when asked.
 3. Start the server. The log should show `Yun's Reflex Collection Loaded!`.
 
 Requires SPT `~4.1.0`.
@@ -41,7 +41,8 @@ dotnet build -c Release
 
 The built mod lands in `bin/Release/YunsReflexCollection/`. To package a release zip,
 copy the build output (DLL, `bundles.json`, `bundles/`) plus this README and LICENSE
-into `user/mods/YunsReflexCollection/` inside a zip.
+into `SPT_Runtime/user/mods/YunsReflexCollection/` inside a zip (the `SPT_Runtime/`
+prefix is required — it is where SPT 4.1 keeps `user/`, and The Forge file check enforces it).
 
 ## Credits
 

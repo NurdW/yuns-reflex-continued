@@ -49,6 +49,8 @@ into `user/mods/YunsReflexCollection/` inside a zip.
 - **Boogle** — "Old PK-06 Restoration", the basis for the PK-06
 - **GlassFullOfSlop** — maintainer of this continued collection
 
+Original authors explicit permission: [screenshot](docs/permission-yunthegane.png)
+
 ## License
 
 MIT — see [LICENSE](LICENSE). Bundled asset permissions follow the original authors' allowances.
